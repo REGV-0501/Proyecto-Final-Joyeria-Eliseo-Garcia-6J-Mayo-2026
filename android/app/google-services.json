@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "914960368203",
+    "project_id": "joyeriabdb",
+    "storage_bucket": "joyeriabdb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:914960368203:android:9c1e6a36eb25be134e43ce",
+        "android_client_info": {
+          "package_name": "com.example.joyeriab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQFJvpG5QF_AW4zFn2Lnw_JuJJkmjwoPQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
